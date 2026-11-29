@@ -1,0 +1,14 @@
+{
+  "name": "rag-literature-portal",
+  "version": "1.0.0",
+  "description": "Bibliometric portal for Retrieval-Augmented Generation literature, built from OpenAlex.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "test": "node --test",
+    "serve": "python -m http.server 8731"
+  }
+}

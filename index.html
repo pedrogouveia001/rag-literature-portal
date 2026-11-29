@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RAG Literature Portal</title>
+  <meta name="description" content="Bibliometria da literatura de Retrieval-Augmented Generation a partir do OpenAlex: volume, áreas, países, periódicos e rede de coautoria." />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">◎</span>
+      <div>
+        <h1>RAG Literature Portal</h1>
+        <p class="sub">Bibliometria de <em>Retrieval-Augmented Generation</em> com dados abertos do OpenAlex</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="overview" aria-selected="true">Panorama</button>
+      <button role="tab" data-tab="network">Coautoria</button>
+      <button role="tab" data-tab="papers">Artigos</button>
+      <button role="tab" data-tab="about">Método</button>
+    </nav>
+    <button id="theme" class="ghost" aria-label="Alternar tema">◐</button>
+  </header>
+
+  <main>
+    <section class="metrics" id="metrics" aria-live="polite"></section>
+
+    <section class="tab" id="tab-overview">
+      <div class="grid">
+        <article class="card wide">
+          <h2>Publicações por ano <small>(corpus completo)</small></h2>
+          <div id="chart-years" class="chart"></div>
+          <p class="note" id="years-note"></p>
+        </article>
+        <article class="card">
+          <h2>Áreas de aplicação <small>(campo do tópico principal)</small></h2>
+          <div id="chart-fields" class="chart"></div>
+        </article>
+        <article class="card">
+          <h2>Países <small>(afiliações dos autores)</small></h2>
+          <div id="chart-countries" class="chart"></div>
+        </article>
+        <article class="card wide">
+          <h2>Veículos com mais artigos <small>(entre os mais citados)</small></h2>
+          <div id="chart-venues" class="chart"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="tab" id="tab-network" hidden>
+      <div class="split">
+        <article class="card">
+          <h2>Rede de coautoria</h2>
+          <p class="note">Autores com pelo menos <input id="min-papers" type="number" min="2" max="10" value="3" aria-label="mínimo de artigos" /> artigos entre os mais citados. Arraste os nós, use a roda do mouse para zoom e clique para ver o perfil.</p>
+          <div id="graph" class="graph"></div>
+        </article>
+        <aside class="card profile" id="profile">
+          <p class="note">Clique em um autor do grafo ou da tabela.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="tab" id="tab-papers" hidden>
+      <article class="card">
+        <div class="filters">
+          <input id="q" type="search" placeholder="Buscar título, autor ou veículo" aria-label="Buscar" />
+          <select id="f-field" aria-label="Área"><option value="">Todas as áreas</option></select>
+          <select id="f-year" aria-label="Ano"><option value="">Todos os anos</option></select>
+          <button id="csv" class="ghost">Exportar CSV</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Título</th><th>Ano</th><th>Citações</th><th>Veículo</th><th>Área</th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <p class="note" id="rows-note"></p>
+      </article>
+    </section>
+
+    <section class="tab" id="tab-about" hidden>
+      <article class="card prose" id="about"></article>
+    </section>
+  </main>
+
+  <div id="tooltip" role="tooltip" hidden></div>
+</body>
+</html>
