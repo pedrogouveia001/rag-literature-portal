@@ -1,8 +1,8 @@
 {
  "query": "\"retrieval-augmented generation\"",
  "from": "2020-01-01",
- "fetchedAt": "2026-11-30T19:28:01.339Z",
- "corpusCount": 28453,
+ "fetchedAt": "2026-12-07T19:53:02.530Z",
+ "corpusCount": 29133,
  "topN": 1000,
  "analyzed": 995,
  "duplicatesRemoved": 5,
@@ -21,7 +21,7 @@
   {
    "key": "2022",
    "label": "2022",
-   "count": 21
+   "count": 22
   },
   {
    "key": "2023",
@@ -31,79 +31,79 @@
   {
    "key": "2024",
    "label": "2024",
-   "count": 2398
+   "count": 2411
   },
   {
    "key": "2025",
    "label": "2025",
-   "count": 8691
+   "count": 8778
   },
   {
    "key": "2026",
    "label": "2026",
-   "count": 17155
+   "count": 17727
   },
   {
    "key": "2027",
    "label": "2027",
-   "count": 12
+   "count": 19
   }
  ],
  "byField": [
   {
    "key": "17",
    "label": "Computer Science",
-   "count": 19578
+   "count": 20032
   },
   {
    "key": "27",
    "label": "Medicine",
-   "count": 2556
+   "count": 2602
   },
   {
    "key": "33",
    "label": "Social Sciences",
-   "count": 2516
+   "count": 2582
   },
   {
    "key": "22",
    "label": "Engineering",
-   "count": 1146
+   "count": 1173
   },
   {
    "key": "14",
    "label": "Business, Management and Accounting",
-   "count": 858
+   "count": 888
   },
   {
    "key": "18",
    "label": "Decision Sciences",
-   "count": 367
+   "count": 374
   },
   {
    "key": "11",
    "label": "Agricultural and Biological Sciences",
-   "count": 231
+   "count": 241
   },
   {
    "key": "32",
    "label": "Psychology",
-   "count": 216
+   "count": 222
   },
   {
    "key": "12",
    "label": "Arts and Humanities",
-   "count": 169
+   "count": 176
   },
   {
    "key": "36",
    "label": "Health Professions",
-   "count": 146
+   "count": 155
   },
   {
    "key": "23",
    "label": "Environmental Science",
-   "count": 122
+   "count": 128
   },
   {
    "key": "25",
@@ -118,7 +118,7 @@
   {
    "key": "30",
    "label": "Pharmacology, Toxicology and Pharmaceutics",
-   "count": 88
+   "count": 92
   },
   {
    "key": "20",
@@ -128,22 +128,22 @@
   {
    "key": "31",
    "label": "Physics and Astronomy",
-   "count": 52
+   "count": 53
   },
   {
    "key": "21",
    "label": "Energy",
-   "count": 34
+   "count": 36
   },
   {
    "key": "28",
    "label": "Neuroscience",
-   "count": 29
+   "count": 31
   },
   {
    "key": "26",
    "label": "Mathematics",
-   "count": 27
+   "count": 30
   },
   {
    "key": "19",
@@ -185,164 +185,164 @@
   {
    "key": "CN",
    "label": "China",
-   "count": 5297
+   "count": 5413
   },
   {
    "key": "US",
    "label": "United States",
-   "count": 4622
+   "count": 4788
   },
   {
    "key": "IN",
    "label": "India",
-   "count": 2183
+   "count": 2248
   },
   {
    "key": "DE",
    "label": "Germany",
-   "count": 984
+   "count": 1009
   },
   {
    "key": "GB",
    "label": "United Kingdom",
-   "count": 958
+   "count": 978
   },
   {
    "key": "KR",
    "label": "South Korea",
-   "count": 779
-  },
-  {
-   "key": "HK",
-   "label": "Hong Kong",
-   "count": 636
+   "count": 827
   },
   {
    "key": "CA",
    "label": "Canada",
-   "count": 627
+   "count": 660
+  },
+  {
+   "key": "HK",
+   "label": "Hong Kong",
+   "count": 655
   },
   {
    "key": "IT",
    "label": "Italy",
-   "count": 617
+   "count": 651
   },
   {
    "key": "ID",
    "label": "Indonesia",
-   "count": 568
+   "count": 642
   },
   {
    "key": "AU",
    "label": "Australia",
-   "count": 516
+   "count": 536
   },
   {
    "key": "BR",
    "label": "Brazil",
-   "count": 478
+   "count": 507
   },
   {
    "key": "SG",
    "label": "Singapore",
-   "count": 469
-  },
-  {
-   "key": "JP",
-   "label": "Japan",
-   "count": 417
+   "count": 500
   },
   {
    "key": "ES",
    "label": "Spain",
-   "count": 344
+   "count": 425
+  },
+  {
+   "key": "JP",
+   "label": "Japan",
+   "count": 425
   },
   {
    "key": "FR",
    "label": "France",
-   "count": 330
+   "count": 339
   },
   {
    "key": "TW",
    "label": "Taiwan",
-   "count": 320
+   "count": 329
   },
   {
    "key": "TR",
    "label": "Turkey",
-   "count": 267
-  },
-  {
-   "key": "NL",
-   "label": "Netherlands",
-   "count": 248
+   "count": 291
   },
   {
    "key": "CH",
    "label": "Switzerland",
-   "count": 243
+   "count": 253
+  },
+  {
+   "key": "NL",
+   "label": "Netherlands",
+   "count": 252
   }
  ],
  "byType": [
   {
    "key": "conference-paper",
    "label": "conference-paper",
-   "count": 10253
+   "count": 10531
   },
   {
    "key": "article",
    "label": "article",
-   "count": 8372
+   "count": 8478
   },
   {
    "key": "preprint",
    "label": "preprint",
-   "count": 5291
+   "count": 5314
   },
   {
    "key": "dissertation",
    "label": "dissertation",
-   "count": 1365
+   "count": 1445
   },
   {
    "key": "other",
    "label": "other",
-   "count": 801
+   "count": 846
   },
   {
    "key": "book-chapter",
    "label": "book-chapter",
-   "count": 600
+   "count": 613
   },
   {
    "key": "dataset",
    "label": "dataset",
-   "count": 338
-  },
-  {
-   "key": "report",
-   "label": "report",
-   "count": 294
-  },
-  {
-   "key": "software",
-   "label": "software",
-   "count": 287
+   "count": 352
   },
   {
    "key": "review",
    "label": "review",
-   "count": 262
+   "count": 329
+  },
+  {
+   "key": "report",
+   "label": "report",
+   "count": 299
+  },
+  {
+   "key": "software",
+   "label": "software",
+   "count": 297
   },
   {
    "key": "conference-abstract",
    "label": "conference-abstract",
-   "count": 257
+   "count": 294
   },
   {
    "key": "book",
    "label": "book",
-   "count": 112
+   "count": 120
   },
   {
    "key": "peer-review",
@@ -352,12 +352,7 @@
   {
    "key": "study-registration",
    "label": "study-registration",
-   "count": 42
-  },
-  {
-   "key": "paratext",
-   "label": "paratext",
-   "count": 26
+   "count": 46
   },
   {
    "key": "editorial",
@@ -373,6 +368,16 @@
    "key": "software-paper",
    "label": "software-paper",
    "count": 13
+  },
+  {
+   "key": "reference-entry",
+   "label": "reference-entry",
+   "count": 11
+  },
+  {
+   "key": "paratext",
+   "label": "paratext",
+   "count": 10
   },
   {
    "key": "letter",
@@ -393,11 +398,6 @@
    "key": "standard",
    "label": "standard",
    "count": 7
-  },
-  {
-   "key": "reference-entry",
-   "label": "reference-entry",
-   "count": 5
   },
   {
    "key": "book-review",
