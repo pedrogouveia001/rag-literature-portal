@@ -1,17 +1,17 @@
 {
  "query": "\"retrieval-augmented generation\"",
  "from": "2020-01-01",
- "fetchedAt": "2026-12-07T19:53:02.530Z",
- "corpusCount": 29133,
+ "fetchedAt": "2026-12-15T02:05:05.302Z",
+ "corpusCount": 29352,
  "topN": 1000,
- "analyzed": 995,
- "duplicatesRemoved": 5,
+ "analyzed": 998,
+ "duplicatesRemoved": 2,
  "untitledDropped": 0,
  "byYear": [
   {
    "key": "2020",
    "label": "2020",
-   "count": 9
+   "count": 8
   },
   {
    "key": "2021",
@@ -21,104 +21,104 @@
   {
    "key": "2022",
    "label": "2022",
-   "count": 22
+   "count": 23
   },
   {
    "key": "2023",
    "label": "2023",
-   "count": 154
+   "count": 162
   },
   {
    "key": "2024",
    "label": "2024",
-   "count": 2411
+   "count": 2367
   },
   {
    "key": "2025",
    "label": "2025",
-   "count": 8778
+   "count": 8717
   },
   {
    "key": "2026",
    "label": "2026",
-   "count": 17727
+   "count": 18038
   },
   {
    "key": "2027",
    "label": "2027",
-   "count": 19
+   "count": 24
   }
  ],
  "byField": [
   {
    "key": "17",
    "label": "Computer Science",
-   "count": 20032
-  },
-  {
-   "key": "27",
-   "label": "Medicine",
-   "count": 2602
+   "count": 20138
   },
   {
    "key": "33",
    "label": "Social Sciences",
-   "count": 2582
+   "count": 2632
+  },
+  {
+   "key": "27",
+   "label": "Medicine",
+   "count": 2618
   },
   {
    "key": "22",
    "label": "Engineering",
-   "count": 1173
+   "count": 1189
   },
   {
    "key": "14",
    "label": "Business, Management and Accounting",
-   "count": 888
+   "count": 890
   },
   {
    "key": "18",
    "label": "Decision Sciences",
-   "count": 374
+   "count": 375
   },
   {
    "key": "11",
    "label": "Agricultural and Biological Sciences",
-   "count": 241
+   "count": 246
   },
   {
    "key": "32",
    "label": "Psychology",
-   "count": 222
+   "count": 220
   },
   {
    "key": "12",
    "label": "Arts and Humanities",
-   "count": 176
+   "count": 181
   },
   {
    "key": "36",
    "label": "Health Professions",
-   "count": 155
+   "count": 161
   },
   {
    "key": "23",
    "label": "Environmental Science",
-   "count": 128
-  },
-  {
-   "key": "25",
-   "label": "Materials Science",
-   "count": 105
+   "count": 133
   },
   {
    "key": "13",
    "label": "Biochemistry, Genetics and Molecular Biology",
-   "count": 100
+   "count": 104
+  },
+  {
+   "key": "25",
+   "label": "Materials Science",
+   "count": 104
   },
   {
    "key": "30",
    "label": "Pharmacology, Toxicology and Pharmaceutics",
-   "count": 92
+   "count": 91
   },
   {
    "key": "20",
@@ -128,7 +128,7 @@
   {
    "key": "31",
    "label": "Physics and Astronomy",
-   "count": 53
+   "count": 56
   },
   {
    "key": "21",
@@ -138,7 +138,7 @@
   {
    "key": "28",
    "label": "Neuroscience",
-   "count": 31
+   "count": 32
   },
   {
    "key": "26",
@@ -156,6 +156,11 @@
    "count": 13
   },
   {
+   "key": "15",
+   "label": "Chemical Engineering",
+   "count": 5
+  },
+  {
    "key": "16",
    "label": "Chemistry",
    "count": 5
@@ -163,12 +168,7 @@
   {
    "key": "35",
    "label": "Dentistry",
-   "count": 4
-  },
-  {
-   "key": "15",
-   "label": "Chemical Engineering",
-   "count": 3
+   "count": 5
   },
   {
    "key": "24",
@@ -185,174 +185,174 @@
   {
    "key": "CN",
    "label": "China",
-   "count": 5413
+   "count": 5564
   },
   {
    "key": "US",
    "label": "United States",
-   "count": 4788
+   "count": 5265
   },
   {
    "key": "IN",
    "label": "India",
-   "count": 2248
+   "count": 2923
   },
   {
    "key": "DE",
    "label": "Germany",
-   "count": 1009
+   "count": 1078
   },
   {
    "key": "GB",
    "label": "United Kingdom",
-   "count": 978
+   "count": 1041
   },
   {
    "key": "KR",
    "label": "South Korea",
-   "count": 827
+   "count": 902
   },
   {
    "key": "CA",
    "label": "Canada",
-   "count": 660
-  },
-  {
-   "key": "HK",
-   "label": "Hong Kong",
-   "count": 655
+   "count": 709
   },
   {
    "key": "IT",
    "label": "Italy",
-   "count": 651
+   "count": 683
   },
   {
    "key": "ID",
    "label": "Indonesia",
-   "count": 642
+   "count": 668
+  },
+  {
+   "key": "HK",
+   "label": "Hong Kong",
+   "count": 656
   },
   {
    "key": "AU",
    "label": "Australia",
-   "count": 536
+   "count": 561
   },
   {
    "key": "BR",
    "label": "Brazil",
-   "count": 507
+   "count": 553
   },
   {
    "key": "SG",
    "label": "Singapore",
-   "count": 500
-  },
-  {
-   "key": "ES",
-   "label": "Spain",
-   "count": 425
+   "count": 514
   },
   {
    "key": "JP",
    "label": "Japan",
-   "count": 425
+   "count": 448
+  },
+  {
+   "key": "ES",
+   "label": "Spain",
+   "count": 442
   },
   {
    "key": "FR",
    "label": "France",
-   "count": 339
+   "count": 414
   },
   {
    "key": "TW",
    "label": "Taiwan",
-   "count": 329
+   "count": 344
   },
   {
    "key": "TR",
    "label": "Turkey",
-   "count": 291
+   "count": 324
   },
   {
    "key": "CH",
    "label": "Switzerland",
-   "count": 253
+   "count": 274
   },
   {
    "key": "NL",
    "label": "Netherlands",
-   "count": 252
+   "count": 267
   }
  ],
  "byType": [
   {
    "key": "conference-paper",
    "label": "conference-paper",
-   "count": 10531
+   "count": 10686
   },
   {
    "key": "article",
    "label": "article",
-   "count": 8478
+   "count": 8650
   },
   {
    "key": "preprint",
    "label": "preprint",
-   "count": 5314
+   "count": 5057
   },
   {
    "key": "dissertation",
    "label": "dissertation",
-   "count": 1445
+   "count": 1538
   },
   {
    "key": "other",
    "label": "other",
-   "count": 846
+   "count": 838
   },
   {
    "key": "book-chapter",
    "label": "book-chapter",
-   "count": 613
+   "count": 622
   },
   {
    "key": "dataset",
    "label": "dataset",
-   "count": 352
+   "count": 357
   },
   {
    "key": "review",
    "label": "review",
-   "count": 329
-  },
-  {
-   "key": "report",
-   "label": "report",
-   "count": 299
-  },
-  {
-   "key": "software",
-   "label": "software",
-   "count": 297
+   "count": 335
   },
   {
    "key": "conference-abstract",
    "label": "conference-abstract",
-   "count": 294
+   "count": 316
+  },
+  {
+   "key": "report",
+   "label": "report",
+   "count": 310
+  },
+  {
+   "key": "software",
+   "label": "software",
+   "count": 300
   },
   {
    "key": "book",
    "label": "book",
-   "count": 120
+   "count": 123
   },
   {
    "key": "peer-review",
    "label": "peer-review",
-   "count": 56
+   "count": 58
   },
   {
    "key": "study-registration",
    "label": "study-registration",
-   "count": 46
+   "count": 49
   },
   {
    "key": "editorial",
@@ -362,22 +362,17 @@
   {
    "key": "supplementary-materials",
    "label": "supplementary-materials",
-   "count": 21
+   "count": 22
   },
   {
    "key": "software-paper",
    "label": "software-paper",
-   "count": 13
+   "count": 14
   },
   {
    "key": "reference-entry",
    "label": "reference-entry",
-   "count": 11
-  },
-  {
-   "key": "paratext",
-   "label": "paratext",
-   "count": 10
+   "count": 12
   },
   {
    "key": "letter",
@@ -385,9 +380,9 @@
    "count": 9
   },
   {
-   "key": "erratum",
-   "label": "erratum",
-   "count": 8
+   "key": "paratext",
+   "label": "paratext",
+   "count": 9
   },
   {
    "key": "data-paper",
@@ -395,9 +390,14 @@
    "count": 7
   },
   {
+   "key": "erratum",
+   "label": "erratum",
+   "count": 7
+  },
+  {
    "key": "standard",
    "label": "standard",
-   "count": 7
+   "count": 6
   },
   {
    "key": "book-review",
